@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BOND Aesthetic | Luxury Aventura Dentist | Expert Smile Design & VIP Dental Care</title>
+    <style>
+        :root {
+            --bond-gold: #c5a059;
+            --bond-black: #0a0a0a;
+            --bond-charcoal: #1a1a1a;
+            --bond-cream: #f9f7f2;
+            --bond-white: #ffffff;
+            --bond-soft-gray: #e0e0e0;
+            --transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+
+        * { box-sizing: border-box; transition: var(--transition); }
+        body { font-family: 'optima', 'Didot', 'Playfair Display', serif; margin: 0; padding: 0; color: #333; line-height: 1.8; background: var(--bond-white); overflow-x: hidden; }
+        
+        p { margin: 0 0 30px 0; font-size: 18px; color: #555; text-align: justify; font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+        h1, h2, h3 { color: var(--bond-black); font-weight: 300; text-transform: uppercase; margin-top: 0; letter-spacing: 2px; }
+
+        /* Navigation & Logo */
+        header { 
+            background: rgba(255, 255, 255, 0.98); 
+            padding: 20px 0; 
+            text-align: center; 
+            position: ; top: 0; z-index: 1000;
+            border-bottom: 1px solid var(--bond-soft-gray);
+            backdrop-filter: blur(10px);
+        }
+        .logo-container { max-width: 180px; margin: 0 auto; filter: grayscale(1) contrast(1.2); }
+        .logo-img { width: 100%; height: auto; display: block; }
+
+        /* Hero Section */
+        .hero { 
+            background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.2)), url('https://static.wixstatic.com/media/f61d7d_3f8eb83ee2f142869384495d855a4f2f~mv2.jpg/v1/crop/x_0,y_2093,w_4672,h_3943/fill/w_499,h_421,fp_0.50_0.50,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/0042.jpg');
+            background-size: cover; background-position: center;
+            height: 90vh; display: flex; align-items: center; justify-content: center; color: white; text-align: center;
+        }
+        .hero-content { max-width: 900px; padding: 0 20px; }
+        .hero h1 { font-size: 4.5rem; color: var(--bond-white); margin: 0; text-shadow: 0 10px 30px rgba(0,0,0,0.3); }
+        .hero p { color: #ffffff; font-size: 1.4rem; margin-top: 25px; letter-spacing: 3px; font-weight: 300; text-align: center; }
+
+        .container { max-width: 1300px; margin: 0 auto; padding: 100px 25px; }
+
+        /* VIP Amenities Grid */
+        .icon-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; margin-top: -100px; position: relative; z-index: 10; }
+        .icon-box { 
+            background: white; padding: 60px 40px; text-align: center; 
+            box-shadow: 0 30px 60px rgba(0,0,0,0.08); border-top: 4px solid var(--bond-gold);
+        }
+        .icon-box svg { width: 45px; height: 45px; fill: var(--bond-gold); margin-bottom: 25px; }
+        .icon-box h3 { font-size: 1.2rem; margin-bottom: 15px; font-weight: 600; }
+        
+        /* Modern Section Layouts */
+        .section { padding: 120px 0; }
+        .section-dark { background: var(--bond-black); color: #fff; }
+        .section-dark h2, .section-dark h3, .section-dark p { color: #fff; }
+        .section-alt { background: var(--bond-cream); }
+        
+        .flex-row { display: flex; align-items: center; gap: 80px; flex-wrap: wrap; }
+        .flex-row.reverse { flex-direction: row-reverse; }
+        .content-col { flex: 1.2; min-width: 450px; }
+        .img-col { flex: 0.8; min-width: 450px; position: relative; }
+        .img-col img { width: 100%; border-radius: 0; box-shadow: 40px 40px 0px var(--bond-gold); filter: brightness(1.05); }
+
+        .accent-title { color: var(--bond-gold); font-size: 0.9rem; font-weight: 700; text-transform: uppercase; letter-spacing: 5px; display: block; margin-bottom: 20px; }
+        h2 { font-size: 3.2rem; margin-bottom: 40px; line-height: 1.2; }
+        h3 { font-size: 1.8rem; margin: 40px 0 20px 0; color: var(--bond-gold); }
+
+        .btn { 
+            display: inline-block; background: var(--bond-gold); color: white !important; 
+            padding: 22px 55px; text-transform: uppercase; font-weight: 600; 
+            margin-top: 40px; text-decoration: none; letter-spacing: 3px; font-size: 0.9rem;
+        }
+        .btn:hover { background: var(--bond-black); transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
+
+        /* Footer & Map */
+        footer { background: var(--bond-black); color: white; padding: 120px 0 60px 0; border-top: 1px solid #333; }
+        .footer-grid { display: grid; grid-template-columns: 1fr 1.6fr; gap: 80px; }
+        .nap-card { background: var(--bond-charcoal); padding: 60px; border: 1px solid #2a2a2a; }
+        .map-wrap { overflow: hidden; height: 650px; filter: grayscale(1) invert(1) opacity(0.8); }
+        .map-wrap iframe { width: 100% !important; height: 100% !important; border: 0; }
+
+        @media (max-width: 1100px) {
+            .hero h1 { font-size: 3rem; }
+            .flex-row { gap: 40px; }
+            .content-col, .img-col { min-width: 100%; }
+            .footer-grid { grid-template-columns: 1fr; }
+            .img-col img { box-shadow: 20px 20px 0px var(--bond-gold); }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo-container">
+        <img src="https://static.wixstatic.com/media/f61d7d_6dfef4c5f99344cea24bf46050233930~mv2.png/v1/fill/w_106,h_70,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/c1165a6e066fc8e7c2af410daaa88d13f7651fa4.png" alt="BOND Aesthetic Logo" class="logo-img">
+    </div>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <p>A NEW STANDARD OF ARTISTRY</p>
+        <h1>AESTHETIC EXCELLENCE</h1>
+        <a href="tel:3057036494" class="btn">Experience BOND: (305) 703-6494</a>
+    </div>
+</section>
+
+<div class="container" style="padding-top: 0; padding-bottom: 20px;">
+    <div class="icon-grid">
+        <div class="icon-box">
+            <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+            <h3>VIP Patient Suites</h3>
+            <p>Private, luxury treatment environments designed for ultimate discretion and comfort.</p>
+        </div>
+        <div class="icon-box">
+            <svg viewBox="0 0 24 24"><path d="M21 16.5C21 16.88 20.79 17.21 20.47 17.38L12.57 21.82C12.41 21.94 12.21 22 12 22C11.79 22 11.59 21.94 11.43 21.82L3.53 17.38C3.21 17.21 3 16.88 3 16.5V7.5C3 7.12 3.21 6.79 3.53 6.62L11.43 2.18C11.59 2.06 11.79 2 12 2C12.21 2 12.41 2.06 12.57 2.18L20.47 6.62C20.79 6.79 21 7.12 21 7.5V16.5Z"/></svg>
+            <h3>Digital Smile Design</h3>
+            <p>Advanced 3D visualization allowing you to preview your perfect smile before we begin.</p>
+        </div>
+        <div class="icon-box">
+            <svg viewBox="0 0 24 24"><path d="M12 2L4.5 20.29L5.21 21L12 18L18.79 21L19.5 20.29L12 2Z"/></svg>
+            <h3>Elite Artistry</h3>
+            <p>Master-level clinicians specialized in high-end cosmetic and restorative rehabilitations.</p>
+        </div>
+    </div>
+</div>
+
+<section class="section">
+    <div class="container">
+        <div class="flex-row">
+            <div class="content-col">
+                <span class="accent-title">Uncompromising Quality</span>
+                <h2>The Art of the Smile at <strong><a href="https://bondaesthetic.com/">BOND Aesthetic</a></strong></h2>
+                <p>In the heart of South Florida, true clinical excellence is defined by the marriage of biological health and aesthetic perfection. <strong><a href="https://bondaesthetic.com/">BOND Aesthetic</a></strong>, based in Aventura (2875 NE 191st St UNIT 201, Aventura, FL 33180), delivers an expert <strong><a href="https://maps.app.goo.gl/Ys4evsghdDT3CPrF8">Aventura dentist</a></strong> service built on the honest commitment of advanced technology blended with personalized, minimally invasive care and ultimate patient comfort, backed by professional expertise. Our philosophy transcends traditional dentistry; we view every patient as a unique canvas, requiring a tailored approach to oral systemic health.</p>
+                
+                <p>For discerning residents seeking a sophisticated <strong><a href="https://maps.app.goo.gl/Ys4evsghdDT3CPrF8">Dentist in Aventura FL</a></strong>, our facility serves as a sanctuary for dental innovation. We understand that a visit to the dental office should be an experience of luxury rather than a clinical chore. By integrating state-of-the-art diagnostic imaging with a compassionate, patient-first methodology, we ensure that every treatment—from the simplest preventative cleaning to the most complex oral surgery—is executed with surgical precision and artistic flair.</p>
+            </div>
+            <div class="img-col">
+                <img src="https://static.wixstatic.com/media/51e97d_851ff873b1344b6c883f69e10d02929a~mv2.jpg/v1/fill/w_323,h_446,fp_0.50_0.35,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/DSC09140.jpg" alt="BOND Aesthetic Modern Operatory">
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section section-alt">
+    <div class="container">
+        <div class="flex-row reverse">
+            <div class="content-col">
+                <span class="accent-title">Clinical Leadership</span>
+                <h2>Voted <strong><a href="https://maps.app.goo.gl/Ys4evsghdDT3CPrF8">Best dentist Aventura</a></strong></h2>
+                <p>True leadership in the dental field is measured by outcomes and patient satisfaction. Recognized for its quality workmanship and 4.9-star rating, BOND Aesthetic provides the <strong><a href="https://maps.app.goo.gl/Ys4evsghdDT3CPrF8">Best dentist Aventura</a></strong> services in a luxury setting with private suites, sedation options, and curated amenities. Our clinical team, led by Dr. Stanley Spektor and Dr. Sharon Sheero, utilizes a multidisciplinary approach to ensure that your smile is not only beautiful but structurally sound and biologically integrated.</p>
+                
+                <p>Our <strong><a href="https://maps.app.goo.gl/Ys4evsghdDT3CPrF8">Aventura dental office</a></strong> is engineered to handle the full spectrum of restorative needs. We specialize in biomimetic dentistry, a movement focused on preserving natural tooth structure and mimicking the properties of natural teeth using advanced ceramic materials. This approach reduces the need for aggressive drilling and ensures long-term durability, providing our patients with restorations that feel, function, and look exactly like their original teeth.</p>
+            </div>
+            <div class="img-col">
+                <img src="https://static.wixstatic.com/media/f61d7d_3f8eb83ee2f142869384495d855a4f2f~mv2.jpg/v1/crop/x_0,y_2093,w_4672,h_3943/fill/w_499,h_421,fp_0.50_0.50,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/0042.jpg" alt="Expert Dental Consultation at BOND Aesthetic">
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section section-dark">
+    <div class="container">
+        <div class="flex-row">
+            <div class="content-col">
+                <h3>High-End Cosmetic Transformations</h3>
+                <p>As the premier <strong><a href="https://maps.app.goo.gl/Ys4evsghdDT3CPrF8">Cosmetic dentist Aventura</a></strong>, we specialize in the "BOND Signature Smile." This involves a comprehensive analysis of facial symmetry, lip line, and skin tone to design porcelain veneers that enhance your natural beauty. We utilize ultra-thin, hand-layered ceramics that offer the translucency and opalescence of natural enamel. Our goal is to create smiles that are indistinguishable from nature, avoiding the "artificial" look often associated with traditional cosmetic work.</p>
+                
+                
+
+                <p>Beyond veneers, our cosmetic suite includes professional-grade teeth whitening, dental bonding, and gum contouring. We use laser technology to reshape the gingival architecture, correcting "gummy smiles" with minimal discomfort and rapid healing. Every cosmetic procedure is preceded by a digital preview, ensuring that you are a co-designer in your transformation. This collaborative process is what allows us to achieve results that consistently exceed expectations.</p>
+            </div>
+            <div class="content-col">
+                <h3>Foundation of Health: General Dentistry</h3>
+                <p>Even the most beautiful smile requires a healthy foundation. As your dedicated <strong><a href="https://maps.app.goo.gl/Ys4evsghdDT3CPrF8">General dentist Aventura</a></strong>, we focus on comprehensive preventative care. This includes high-resolution digital x-rays with minimal radiation, periodontal health screenings using DNA testing for bacterial pathogens, and oral cancer screenings. We believe that by identifying issues at the molecular level, we can intervene early and preserve your natural dentition for a lifetime.</p>
+                
+                
+
+                <p>Our general services also encompass advanced endodontics and oral surgery. We utilize microscopic technology for root canal therapy, ensuring the highest success rates by identifying even the most complex canal structures. For patients with missing teeth, our dental implant solutions, including All-on-4 full-arch rehabilitations, provide a permanent, stable, and life-changing alternative to traditional dentures. We utilize 3D-guided implant surgery for maximum safety and predictable aesthetic outcomes.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div style="max-width: 900px; margin: 0 auto; text-align: center;">
+            <span class="accent-title">The BOND Difference</span>
+            <h2>Modern Orthodontics & Rehabilitation</h2>
+            <p>At BOND Aesthetic, we recognize that malocclusion (misaligned teeth) is more than just a cosmetic concern; it is a functional issue that can lead to TMJ disorders, sleep apnea, and premature tooth wear. Our orthodontic solutions, including clear aligner therapy, are integrated into our full-mouth rehabilitation plans. By correcting the bite and aligning the arches, we create a stable environment for our cosmetic and restorative work to thrive.</p>
+            
+            <p>Full mouth rehabilitation is the pinnacle of dental artistry. It requires a deep understanding of occlusion (how teeth bite together) and neuromuscular dentistry. For patients with extensive wear, missing teeth, or collapsing bites, we rebuild the vertical dimension of the face using a combination of crowns, bridges, and implants. This not only restores chewing function but provides a "dental facelift" by supporting the soft tissues of the face, resulting in a more youthful and vibrant appearance.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section section-alt" style="text-align: center;">
+    <div class="container">
+        <span class="accent-title">Exclusive Access</span>
+        <h2>Your Journey to Perfection Begins Here</h2>
+        <p style="max-width: 1000px; margin: 0 auto; font-size: 1.3rem; font-family: 'optima', serif;">Experience a dental office where your time is respected, your comfort is prioritized, and your health is handled with the highest level of professional expertise. Our team led by Dr. Stanley Spektor and Dr. Sharon Sheero is ready to welcome you to the BOND family. From our curated amenities to our private sedation suites, every detail of our practice is designed to provide you with the ultimate VIP experience in Aventura.</p>
+        <a href="tel:3057036494" class="btn">Schedule Your Private Consultation</a>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <div class="footer-grid">
+            <div class="nap-card">
+                <h2>BOND AESTHETIC</h2>
+                <div style="margin-top: 40px; letter-spacing: 1px; font-weight: 300;">
+                    <p style="color: #fff;"><strong>Luxury Practice:</strong><br>
+                    2875 NE 191st St UNIT 201,<br> Aventura, FL 33180</p>
+                    
+                    <p style="color: #fff;"><strong>Concierge Line:</strong><br>
+                    <a href="tel:3057036494" style="color: var(--bond-gold); text-decoration: none;">(305) 703-6494</a></p>
+                    
+                    <p style="color: #fff;"><strong>Digital Home:</strong><br>
+                    <a href="https://bondaesthetic.com/" style="color: var(--bond-gold); text-decoration: none;">www.bondaesthetic.com</a></p>
+                    
+                    <p style="color: #fff;"><strong>Clinical Hours:</strong><br>
+                    Mon - Fri: 9:00 AM – 6:00 PM<br>
+                    Sat: 9:00 AM – 3:00 PM<br>
+                    <em>Closed Sundays</em></p>
+                </div>
+            </div>
+            <div class="map-wrap">
+                <iframe src="https://www.google.com/maps/d/embed?mid=1nspIHNVvjwatEIzNV7E1yuYuFu7yWtU&ehbc=2E312F" width="640" height="480"></iframe>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 80px; border-top: 1px solid #222; padding-top: 40px; font-size: 0.8rem; opacity: 0.5; letter-spacing: 2px;">
+            © 2026 BOND AESTHETIC. ALL RIGHTS RESERVED. DESIGNED FOR EXCELLENCE.
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
